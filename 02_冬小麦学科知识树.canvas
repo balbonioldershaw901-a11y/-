@@ -1,0 +1,378 @@
+{
+  "nodes": [
+    {
+      "id": "a000000000000001",
+      "type": "group",
+      "x": 0,
+      "y": -160,
+      "width": 1560,
+      "height": 480,
+      "color": "2",
+      "label": "主枝 1：机理模型引擎 [学习中]"
+    },
+    {
+      "id": "a000000000000002",
+      "type": "group",
+      "x": 0,
+      "y": 380,
+      "width": 1560,
+      "height": 680,
+      "color": "2",
+      "label": "主枝 2：四类输入与本土化数据 [学习中]"
+    },
+    {
+      "id": "a000000000000003",
+      "type": "group",
+      "x": 0,
+      "y": 1120,
+      "width": 1560,
+      "height": 500,
+      "color": "2",
+      "label": "主枝 3：生长过程与输出指标 [学习中]"
+    },
+    {
+      "id": "a000000000000004",
+      "type": "group",
+      "x": 0,
+      "y": 1680,
+      "width": 1560,
+      "height": 240,
+      "label": "主枝 4：遥感识别与 LAI 反演 [阶段 2 & 4 解锁]"
+    },
+    {
+      "id": "a000000000000005",
+      "type": "group",
+      "x": 0,
+      "y": 1980,
+      "width": 1560,
+      "height": 240,
+      "label": "主枝 5：机器学习耦合与多尺度验证 [阶段 5 & 6 解锁]"
+    },
+    {
+      "id": "b000000000000000",
+      "type": "text",
+      "x": -540,
+      "y": 860,
+      "width": 420,
+      "height": 260,
+      "color": "5",
+      "text": "# 🌳 冬小麦学科知识树\n**WOFOST 多情景模拟 × 遥感 LAI × 随机森林估产**\n\n- 🟠 **橙色**：当前学习中（阶段 1）\n- 🟢 **绿色**：你确认理解后变绿\n- ⚪ **灰色**：后续阶段解锁\n\n> 我们在对话里每聊到一个新词，都会自动作为新树叶挂到对应主枝上。"
+    },
+    {
+      "id": "b100000000000001",
+      "type": "text",
+      "x": 40,
+      "y": 10,
+      "width": 340,
+      "height": 140,
+      "color": "2",
+      "text": "### ① 机理模型引擎\n生理公式集合（WOFOST）与 Python 运行壳（PCSE），以及理想供水/雨养两种生产模式。"
+    },
+    {
+      "id": "b100000000000002",
+      "type": "file",
+      "file": "名词卡片/PCSE与WOFOST.md",
+      "x": 460,
+      "y": -120,
+      "width": 490,
+      "height": 400,
+      "color": "2"
+    },
+    {
+      "id": "b100000000000003",
+      "type": "file",
+      "file": "名词卡片/水分模式_PP与WLP.md",
+      "x": 1020,
+      "y": -120,
+      "width": 490,
+      "height": 400,
+      "color": "2"
+    },
+    {
+      "id": "b200000000000001",
+      "type": "text",
+      "x": 40,
+      "y": 620,
+      "width": 340,
+      "height": 150,
+      "color": "2",
+      "text": "### ② 四类输入与本土数据\n`Crop + Soil + Weather + Agro` 四件套，以及如何用区域土壤/格点气象构造多情景。"
+    },
+    {
+      "id": "b200000000000002",
+      "type": "file",
+      "file": "名词卡片/四类输入_CSWA.md",
+      "x": 460,
+      "y": 420,
+      "width": 490,
+      "height": 430,
+      "color": "2"
+    },
+    {
+      "id": "b200000000000003",
+      "type": "file",
+      "file": "名词卡片/土壤情景维度与Table2.md",
+      "x": 1020,
+      "y": 420,
+      "width": 490,
+      "height": 430,
+      "color": "2"
+    },
+    {
+      "id": "b200000000000004",
+      "type": "text",
+      "x": 460,
+      "y": 890,
+      "width": 490,
+      "height": 130,
+      "text": "#### ⚪ 待学：作物表函数与发育开关\n`AMAXTB`（最大光合表）、`SLATB`（比叶面积表）、`TMPFTB`（温度响应表）与 `IDSL` 光周期/春化开关"
+    },
+    {
+      "id": "b200000000000005",
+      "type": "text",
+      "x": 1020,
+      "y": 890,
+      "width": 490,
+      "height": 130,
+      "text": "#### ⚪ 待学：NASA POWER 格点天气与空间映射\n`BoundedNASAPowerWeatherDataProvider`、Voronoi 空间分配与气象站辐射换算"
+    },
+    {
+      "id": "b300000000000001",
+      "type": "text",
+      "x": 40,
+      "y": 1300,
+      "width": 340,
+      "height": 140,
+      "color": "2",
+      "text": "### ③ 生长过程与输出指标\n小麦从出苗到成熟的进度条（`DVS`），以及干物质、籽粒产量和叶面积输出。"
+    },
+    {
+      "id": "b300000000000002",
+      "type": "file",
+      "file": "名词卡片/发育阶段_DVS与max_duration.md",
+      "x": 460,
+      "y": 1160,
+      "width": 490,
+      "height": 420,
+      "color": "2"
+    },
+    {
+      "id": "b300000000000003",
+      "type": "file",
+      "file": "名词卡片/输出指标_TWSO_TAGP_LAI.md",
+      "x": 1020,
+      "y": 1160,
+      "width": 490,
+      "height": 420,
+      "color": "2"
+    },
+    {
+      "id": "b400000000000001",
+      "type": "text",
+      "x": 40,
+      "y": 1730,
+      "width": 340,
+      "height": 140,
+      "text": "### ④ 遥感掩膜与 LAI 反演\n先在卫星图上认出“哪块地种了冬小麦”，再提取生长期 `LAI` 曲线。"
+    },
+    {
+      "id": "b400000000000002",
+      "type": "text",
+      "x": 460,
+      "y": 1730,
+      "width": 490,
+      "height": 140,
+      "text": "#### ⚪ 待学：冬前 NDVI 双峰直方图与人工盲标\n11–12 月哨兵 2 号 Otsu 候选掩膜 vs 400 点盲标验证精度"
+    },
+    {
+      "id": "b400000000000003",
+      "type": "text",
+      "x": 1020,
+      "y": 1730,
+      "width": 490,
+      "height": 140,
+      "text": "#### ⚪ 待学：模拟 LAI 如何连接遥感 LAI\n模型逐日 `LAI` 与卫星多时相 `LAI / LAIgreen` 的时空对齐"
+    },
+    {
+      "id": "b500000000000001",
+      "type": "text",
+      "x": 40,
+      "y": 2030,
+      "width": 340,
+      "height": 140,
+      "text": "### ⑤ 随机森林与多尺度验证\n用模拟情景库训练机器学习回归器，在卫星像元上反演产量并对照实测/年鉴。"
+    },
+    {
+      "id": "b500000000000002",
+      "type": "text",
+      "x": 460,
+      "y": 2030,
+      "width": 490,
+      "height": 140,
+      "text": "#### ⚪ 待学：随机森林训练与预测原理\n`RandomForestRegressor` 分裂规则、`LeaveOneGroupOut` 与特征输入"
+    },
+    {
+      "id": "b500000000000003",
+      "type": "text",
+      "x": 1020,
+      "y": 2030,
+      "width": 490,
+      "height": 140,
+      "text": "#### ⚪ 待学：`SQ_FINAL92` 冻结诊断与年鉴水杂率\n商丘 92 条模拟收尾结论、地块观测 vs 统计年鉴 12.5% 含水率换算"
+    }
+  ],
+  "edges": [
+    {
+      "id": "f000000000000001",
+      "fromNode": "b000000000000000",
+      "fromSide": "right",
+      "toNode": "b100000000000001",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "f000000000000002",
+      "fromNode": "b000000000000000",
+      "fromSide": "right",
+      "toNode": "b200000000000001",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "f000000000000003",
+      "fromNode": "b000000000000000",
+      "fromSide": "right",
+      "toNode": "b300000000000001",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "f000000000000004",
+      "fromNode": "b000000000000000",
+      "fromSide": "right",
+      "toNode": "b400000000000001",
+      "toSide": "left"
+    },
+    {
+      "id": "f000000000000005",
+      "fromNode": "b000000000000000",
+      "fromSide": "right",
+      "toNode": "b500000000000001",
+      "toSide": "left"
+    },
+    {
+      "id": "f100000000000001",
+      "fromNode": "b100000000000001",
+      "fromSide": "right",
+      "toNode": "b100000000000002",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "f100000000000002",
+      "fromNode": "b100000000000002",
+      "fromSide": "right",
+      "toNode": "b100000000000003",
+      "toSide": "left",
+      "color": "2",
+      "label": "两种运行模式"
+    },
+    {
+      "id": "f200000000000001",
+      "fromNode": "b200000000000001",
+      "fromSide": "right",
+      "toNode": "b200000000000002",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "f200000000000002",
+      "fromNode": "b200000000000002",
+      "fromSide": "right",
+      "toNode": "b200000000000003",
+      "toSide": "left",
+      "color": "2",
+      "label": "Soil 维度展开"
+    },
+    {
+      "id": "f200000000000003",
+      "fromNode": "b200000000000002",
+      "fromSide": "bottom",
+      "toNode": "b200000000000004",
+      "toSide": "top",
+      "label": "Crop 进阶"
+    },
+    {
+      "id": "f200000000000004",
+      "fromNode": "b200000000000003",
+      "fromSide": "bottom",
+      "toNode": "b200000000000005",
+      "toSide": "top",
+      "label": "Weather 进阶"
+    },
+    {
+      "id": "f300000000000001",
+      "fromNode": "b300000000000001",
+      "fromSide": "right",
+      "toNode": "b300000000000002",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "f300000000000002",
+      "fromNode": "b300000000000002",
+      "fromSide": "right",
+      "toNode": "b300000000000003",
+      "toSide": "left",
+      "color": "2",
+      "label": "DVS=2 产出籽粒"
+    },
+    {
+      "id": "f340000000000001",
+      "fromNode": "b300000000000003",
+      "fromSide": "bottom",
+      "toNode": "b400000000000003",
+      "toSide": "top",
+      "color": "5",
+      "label": "LAI：机理模型连接遥感的桥梁"
+    },
+    {
+      "id": "f400000000000001",
+      "fromNode": "b400000000000001",
+      "fromSide": "right",
+      "toNode": "b400000000000002",
+      "toSide": "left"
+    },
+    {
+      "id": "f400000000000002",
+      "fromNode": "b400000000000002",
+      "fromSide": "right",
+      "toNode": "b400000000000003",
+      "toSide": "left",
+      "label": "掩膜内提 LAI"
+    },
+    {
+      "id": "f450000000000001",
+      "fromNode": "b400000000000003",
+      "fromSide": "bottom",
+      "toNode": "b500000000000002",
+      "toSide": "top",
+      "label": "喂入随机森林反演产量"
+    },
+    {
+      "id": "f500000000000001",
+      "fromNode": "b500000000000001",
+      "fromSide": "right",
+      "toNode": "b500000000000002",
+      "toSide": "left"
+    },
+    {
+      "id": "f500000000000002",
+      "fromNode": "b500000000000002",
+      "fromSide": "right",
+      "toNode": "b500000000000003",
+      "toSide": "left",
+      "label": "产量验证"
+    }
+  ]
+}
