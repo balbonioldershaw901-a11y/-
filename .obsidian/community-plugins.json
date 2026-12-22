@@ -1,6 +1,8 @@
 [
     "dataview",
     "advanced-canvas",
-    "obsidian-mind-map",
-    "obsidian-git"
+    "obsidian-git",
+    "canvas-mindmap",
+    "obsidian-enhancing-mindmap",
+    "lineage"
 ]

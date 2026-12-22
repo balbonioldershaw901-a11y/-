@@ -1,1 +1,6 @@
-{"alwaysUpdateLinks":true,"newLinkFormat":"shortest","showLineNumber":true,"strictLineBreaks":false}
+{
+  "alwaysUpdateLinks": true,
+  "newLinkFormat": "shortest",
+  "showLineNumber": true,
+  "strictLineBreaks": false
+}

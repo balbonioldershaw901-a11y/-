@@ -1,0 +1,24 @@
+/* 1. 在 Canvas 白板内嵌卡片中隐藏占地方的 YAML 笔记属性表，直接露出正文标题与人话解释（单独打开笔记时仍正常显示属性） */
+.canvas-node-content .metadata-container {
+  display: none !important;
+}
+
+/* 2. 让白板内嵌 Markdown 卡片顶部更紧凑、字号清晰易读 */
+.canvas-node-content .markdown-preview-view {
+  padding: 14px 18px !important;
+  font-size: 14.5px !important;
+  line-height: 1.6 !important;
+}
+
+.canvas-node-content .inline-title {
+  font-size: 1.2em !important;
+  margin-bottom: 0.4em !important;
+}
+
+/* 3. 给连线文字加不透明底色胶囊，彻底避免和网格线或边框混在一起看不清 */
+.canvas-edge-label {
+  padding: 3px 8px !important;
+  border-radius: 6px !important;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+}

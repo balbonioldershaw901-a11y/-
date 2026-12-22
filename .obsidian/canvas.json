@@ -1,0 +1,7 @@
+{
+  "newFileLocation": "current",
+  "defaultWheelBehavior": "zoom",
+  "zoomToFade": 0.05,
+  "snapToGrid": true,
+  "snapToObjects": true
+}
