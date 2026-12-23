@@ -1,5 +1,6 @@
 {
   "enabledCssSnippets": [
     "readable-canvas"
-  ]
+  ],
+  "showRibbon": true
 }
